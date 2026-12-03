@@ -1,0 +1,5 @@
+🎀 a tiny universe for Billu 🐱
+
+open index.html in any browser.
+the gift unlocks on 5 december, 12:00 am (IST) — until then it shows a countdown.
+works fully offline. made with ❤️
